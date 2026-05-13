@@ -1,22 +1,49 @@
-### Hi there 👋
-<p align="center">
-  <img src="https://github.com/thompsonemerson/thompsonemerson/raw/master/cover-thompson.png" height="200"/>
-</p>
+# Dalpat Singh
 
-<h1 align="center"><img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> My name is Dalpat Singh Purohit</h1>
-<h3 align="center">Technopreneur | Technical Content Creator</h3>
+**Full-Stack Developer · AI Tooling**
 
-<!--
-**dalpat/dalpat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web platforms, AI-powered developer tools, and automation infrastructure. Currently focused on agent-based workflows, AI UI primitives, and full-stack product engineering.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔨 Currently Shipping (2026)
+
+- **[`issue-agent`](https://github.com/dalpat/issue-agent)** — Automated issue triage and agent workflows
+- **[`opencode-ui`](https://github.com/dalpat/opencode-ui)** — UI toolkit for AI-powered code interfaces
+- **[`agent-og-skills`](https://github.com/dalpat/agent-og-skills)** — Micro-skills framework for AI agents grounded in software engineering principles
+- **[`whisper-dictate`](https://github.com/dalpat/whisper-dictate)** — Voice-to-text dictation harness using OpenAI Whisper
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages:** JavaScript/TypeScript · PHP · Python · Rust · Bash  
+**Frontend:** React · Electron  
+**Backend:** Laravel · Node.js  
+**AI / DevOps:** Docker · Linux · Shell scripting  
+
+---
+
+## 📌 Featured Work
+
+| Project | Description | Stack | Stars |
+|---------|-------------|-------|-------|
+| [`issue-agent`](https://github.com/dalpat/issue-agent) | Automated issue triage and agent workflows | Shell | 1 |
+| [`opencode-ui`](https://github.com/dalpat/opencode-ui) | UI toolkit for AI-powered code interfaces | JavaScript | 1 |
+| [`agent-og-skills`](https://github.com/dalpat/agent-og-skills) | Reusable skill primitives for AI agents | — | 2 |
+| [`whisper-dictate`](https://github.com/dalpat/whisper-dictate) | Voice-to-text dictation harness using OpenAI Whisper | Shell | 0 |
+
+---
+
+## 🐧 Personal Tools
+
+Built for my own Linux desktop workflow — not production SaaS, but solid utility code:
+
+- [`focus-under-cursor`](https://github.com/dalpat/focus-under-cursor) — Cursor-aware window focus for GNOME ([extensions.gnome.org](https://extensions.gnome.org/extension/9578/focus-under-cursor-on-overview-exit/))
+- [`raven-sidebar`](https://github.com/dalpat/raven-sidebar) — Budgie-style sidebar for GNOME Shell ([extensions.gnome.org](https://extensions.gnome.org/extension/9663/raven-sidebar/))
+- [`gnome-equilizer`](https://github.com/dalpat/gnome-equilizer) — System audio equalizer for GNOME
+- [`git-tools`](https://github.com/dalpat/git-tools) — Git utilities and workflow helpers
+
+---
+
+> 💬 *Open to full-time and contract opportunities in AI tooling, developer experience, and full-stack product engineering.*
