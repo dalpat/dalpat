@@ -1,26 +1,29 @@
 # Dalpat Singh
 
-**Full-Stack Developer · AI Tooling**
+**AI Tooling & Agent Workflows · Full-Stack Developer**
 
-I build web platforms, AI-powered developer tools, and automation infrastructure. Currently focused on agent-based workflows, AI UI primitives, and full-stack product engineering.
+I build AI-powered developer tools, agent-based workflows, and the interfaces
+around them — self-hosted answer engines, issue-triage agents, reusable agent
+skills, and AI code UIs. Full-stack across web and native Linux.
 
 ---
 
-## 🔨 Currently Shipping (2026)
+## 🤖 AI Tooling & Agents
 
+- **[`answer-engine`](https://github.com/dalpat/answer-engine)** — Self-hosted, Perplexity/Kimi-style answer engine on your own OpenAI-compatible models — SvelteKit 5, BYOK, cited answers from web search, persistent threads
+- **[`agent-og-skills`](https://github.com/dalpat/agent-og-skills)** — Micro-skills for AI agents, grounded in timeless software-engineering principles
 - **[`issue-agent`](https://github.com/dalpat/issue-agent)** — Automated issue triage and agent workflows
 - **[`opencode-ui`](https://github.com/dalpat/opencode-ui)** — UI toolkit for AI-powered code interfaces
-- **[`agent-og-skills`](https://github.com/dalpat/agent-og-skills)** — Micro-skills framework for AI agents grounded in software engineering principles
-- **[`whisper-dictate`](https://github.com/dalpat/whisper-dictate)** — Voice-to-text dictation harness using OpenAI Whisper
+- **[`whisper-dictate`](https://github.com/dalpat/whisper-dictate)** — Voice-to-text dictation using OpenAI Whisper
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages:** JavaScript/TypeScript · PHP · Python · Rust · Bash  
-**Frontend:** React · Electron  
-**Backend:** Laravel · Node.js  
-**AI / DevOps:** Docker · Linux · Shell scripting  
+**AI:** LLM agents · OpenAI-compatible APIs · Whisper · retrieval + citations (RAG) · BYOK  
+**Languages:** TypeScript/JavaScript · Python · Rust · PHP · Go · Bash  
+**Web:** SvelteKit · React · Node.js · Laravel · Electron  
+**Native / Tooling:** Rust · GTK4 · GNOME · Docker · Linux  
 
 ---
 
@@ -28,22 +31,25 @@ I build web platforms, AI-powered developer tools, and automation infrastructure
 
 | Project | Description | Stack | Stars |
 |---------|-------------|-------|-------|
-| [`issue-agent`](https://github.com/dalpat/issue-agent) | Automated issue triage and agent workflows | Shell | 1 |
-| [`opencode-ui`](https://github.com/dalpat/opencode-ui) | UI toolkit for AI-powered code interfaces | JavaScript | 1 |
-| [`agent-og-skills`](https://github.com/dalpat/agent-og-skills) | Reusable skill primitives for AI agents | — | 2 |
-| [`whisper-dictate`](https://github.com/dalpat/whisper-dictate) | Voice-to-text dictation harness using OpenAI Whisper | Shell | 0 |
+| [`answer-engine`](https://github.com/dalpat/answer-engine) | Self-hosted, cited answer engine (BYOK) | SvelteKit · TS | 0 |
+| [`agent-og-skills`](https://github.com/dalpat/agent-og-skills) | Reusable skill primitives for AI agents | Shell | 2 |
+| [`issue-agent`](https://github.com/dalpat/issue-agent) | Automated issue triage and agent workflows | Shell | 2 |
+| [`opencode-ui`](https://github.com/dalpat/opencode-ui) | UI toolkit for AI-powered code interfaces | JavaScript | 2 |
+| [`whisper-dictate`](https://github.com/dalpat/whisper-dictate) | Voice-to-text dictation with OpenAI Whisper | Shell | 1 |
+| [`diskscope`](https://github.com/dalpat/diskscope) | GTK4 disk-usage analyzer for GNOME | Rust · GTK4 | 10 |
 
 ---
 
-## 🐧 Personal Tools
+## 🐧 Native Linux / GNOME
 
-Built for my own Linux desktop workflow — not production SaaS, but solid utility code:
+Rust + GTK4 desktop apps and GNOME Shell extensions:
 
-- [`focus-under-cursor`](https://github.com/dalpat/focus-under-cursor) — Cursor-aware window focus for GNOME ([extensions.gnome.org](https://extensions.gnome.org/extension/9578/focus-under-cursor-on-overview-exit/))
-- [`raven-sidebar`](https://github.com/dalpat/raven-sidebar) — Budgie-style sidebar for GNOME Shell ([extensions.gnome.org](https://extensions.gnome.org/extension/9663/raven-sidebar/))
-- [`gnome-equilizer`](https://github.com/dalpat/gnome-equilizer) — System audio equalizer for GNOME
-- [`git-tools`](https://github.com/dalpat/git-tools) — Git utilities and workflow helpers
+- [`diskscope`](https://github.com/dalpat/diskscope) — GTK4 disk-usage analyzer (Rust, ⭐10)
+- [`filescope`](https://github.com/dalpat/filescope) — Native file manager (Rust · GTK4 · libadwaita)
+- [`docker-manager`](https://github.com/dalpat/docker-manager) — Docker management tool (Rust)
+- [`raven-sidebar`](https://github.com/dalpat/raven-sidebar) — Budgie Raven-style sidebar ([extensions.gnome.org](https://extensions.gnome.org/extension/9663/raven-sidebar/))
+- [`focus-under-cursor`](https://github.com/dalpat/focus-under-cursor) — Cursor-aware window focus ([extensions.gnome.org](https://extensions.gnome.org/extension/9578/focus-under-cursor-on-overview-exit/))
 
 ---
 
-> 💬 *Open to full-time and contract opportunities in AI tooling, developer experience, and full-stack product engineering.*
+> 💬 *Open to full-time and contract opportunities in AI tooling, agent systems, developer experience, and full-stack engineering.*
