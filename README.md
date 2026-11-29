@@ -2,6 +2,8 @@
 
 **AI Tooling & Agent Workflows · Full-Stack Developer**
 
+<a href="https://www.buymeacoffee.com/dalpat" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 I build AI-powered developer tools, agent-based workflows, and the interfaces
 around them — self-hosted answer engines, issue-triage agents, reusable agent
 skills, and AI code UIs. Full-stack across web and native Linux.
